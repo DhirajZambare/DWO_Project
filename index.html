@@ -1,8 +1,8 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Change Ready Analyzer V8.1 | Group 8</title><style>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Change Ready Analyzer V9 | Group 8</title><style>
 :root{--nav:#132a3b;--nav2:#1d3b4d;--bg:#f4f6f7;--ink:#183041;--muted:#60717b;--line:#dce4e7;--teal:#087e78;--teal-soft:#e5f5f1;--amber:#9a6508;--amber-soft:#fff3d9;--red:#a63b3b;--white:#fff;--shadow:0 4px 18px #1230470a}*{box-sizing:border-box}body{margin:0;background:var(--bg);font:14px/1.5 -apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif;color:var(--ink)}button,input,textarea,select{font:inherit}button{cursor:pointer}button:disabled{opacity:.5;cursor:not-allowed}button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible{outline:3px solid #59b4aa;outline-offset:2px}a{color:var(--teal);overflow-wrap:anywhere}h1,h2,h3,p{margin:0}h1{font-size:29px;line-height:1.2;letter-spacing:-.8px}h2{font-size:20px;line-height:1.3;letter-spacing:-.3px}h3{font-size:15px}small,.muted{color:var(--muted)}.shell{display:grid;grid-template-columns:244px minmax(0,1fr);min-height:100vh}.sidebar{background:var(--nav);color:#dbe6ed;position:sticky;top:0;height:100vh;display:flex;flex-direction:column;padding:26px 16px}.brand{display:flex;gap:11px;align-items:center;padding:0 7px 28px}.brandmark{width:42px;height:42px;background:#2bb3a5;border-radius:10px;display:grid;place-items:center;color:#082c32;font-weight:900;font-size:24px}.brand strong{color:white;font-size:16px;line-height:1.15;display:block}.brand small{color:#aac2cc;font-size:11px}.navlabel{font-size:10px;font-weight:700;color:#91b1c0;letter-spacing:1.7px;margin:14px 12px 7px}.nav{display:flex;flex-direction:column;gap:5px}.nav button{color:#dbe6ed;background:transparent;border:none;text-align:left;border-radius:7px;padding:11px 12px;display:flex;align-items:center;gap:10px}.nav button span{width:22px;text-align:center;color:#a7c7ce;font-size:16px}.nav button.active{color:white;background:#285265;box-shadow:inset 3px 0 #4bd2bd}.nav button:hover{background:var(--nav2)}.sidebar footer{margin-top:auto;padding:16px 10px 0;border-top:1px solid #395365;font-size:11px;color:#abc1cb}.content{min-width:0}.top{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:15px 29px;background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:4}.top .trail{font-size:12px;color:var(--muted)}.top strong{color:var(--ink)}.status-dot{height:8px;width:8px;background:#0da18f;border-radius:100%;display:inline-block;margin-right:6px}.wrap{max-width:1300px;margin:auto;padding:26px 30px 50px}.heading{display:flex;justify-content:space-between;gap:14px;align-items:flex-start;margin-bottom:22px}.eyebrow{text-transform:uppercase;letter-spacing:1.4px;font-size:10px;font-weight:750;color:var(--teal);margin-bottom:6px}.sub{color:var(--muted);margin-top:7px;max-width:760px}.actions{display:flex;gap:8px;flex-wrap:wrap;align-items:center}.btn{background:white;border:1px solid #cbd8dc;border-radius:7px;padding:9px 13px;color:var(--ink);font-weight:650;white-space:nowrap;display:inline-flex;align-items:center;gap:6px;text-decoration:none}.btn:hover{background:#eef5f5}.btn.primary{background:var(--teal);color:white;border-color:var(--teal)}.btn.primary:hover{background:#056b65}.btn.small{padding:5px 8px;font-size:12px}.btn.danger{color:var(--red)}.grid{display:grid;gap:16px}.g2{grid-template-columns:repeat(2,minmax(0,1fr))}.g3{grid-template-columns:repeat(3,minmax(0,1fr))}.g4{grid-template-columns:repeat(4,minmax(0,1fr))}.card{padding:20px;background:white;border:1px solid var(--line);border-radius:10px;box-shadow:var(--shadow);min-width:0}.card+.card.space,.space{margin-top:16px}.cardhead{display:flex;justify-content:space-between;align-items:flex-start;gap:8px;margin-bottom:15px}.cardhead p{font-size:12px;margin-top:4px;color:var(--muted)}.metric{font-size:30px;font-weight:750;letter-spacing:-1px;margin:7px 0 0}.metric.long{font-size:19px;letter-spacing:-.4px;line-height:1.25}.metriclabel{font-size:11px;font-weight:700;letter-spacing:.5px;text-transform:uppercase;color:var(--muted)}.pill{display:inline-block;border-radius:20px;padding:4px 9px;font-size:11px;font-weight:700;background:#e9eef1;color:#50616b;white-space:normal}.pill.good{color:#07655d;background:#dff5ec}.pill.warn{color:var(--amber);background:var(--amber-soft)}.pill.bad{color:var(--red);background:#fce7e6}.pill.dark{background:#254b5a;color:#e2f6f3}.notice{padding:12px 15px;border:1px solid #e3d3a9;background:#fffaf0;border-radius:8px;color:#775c27;margin-bottom:16px;font-size:13px}.notice.info{background:#edf6f6;border-color:#c6e4df;color:#255a5c}.hero{background:linear-gradient(125deg,#173749,#21596a);color:#fff;padding:24px;border-radius:11px;margin-bottom:16px;display:flex;align-items:center;justify-content:space-between;gap:16px}.hero .eyebrow{color:#7de1cd}.hero p{color:#d0e4e8;font-size:13px;max-width:690px}.hero .btn{background:#fff;color:var(--nav);border:0}.bar-row{display:grid;grid-template-columns:minmax(130px,1.3fr) minmax(95px,1fr) 54px 65px;gap:10px;align-items:center;padding:12px 0;border-bottom:1px solid #edf1f3}.bar-row:last-child{border-bottom:0}.bar{height:9px;border-radius:8px;background:#e7ecef;overflow:hidden}.bar i{display:block;height:100%;background:var(--teal);border-radius:8px}.bar i.low{background:#c18c29}.bar i.bad{background:#b65852}.ruleline{padding:11px 0;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;gap:10px}.ruleline:last-child{border:0}.label{display:block;font-weight:650;font-size:12px;margin-bottom:5px;color:#324d5a}input[type=text],input[type=date],textarea,select{display:block;width:100%;padding:9px 10px;border:1px solid #cbd7db;border-radius:6px;background:white;color:var(--ink);min-height:39px}textarea{resize:vertical;min-height:85px}label.field{display:block;margin-bottom:13px}.checks{display:flex;gap:12px;flex-wrap:wrap;font-size:12px;margin:12px 0}.checks label{display:flex;align-items:center;gap:6px}input[type=checkbox]{accent-color:var(--teal)}.tablewrap{overflow:auto}table{width:100%;border-collapse:collapse;font-size:12px;text-align:left}th{background:#f1f5f6;padding:10px;font-size:11px;color:#536b76;text-transform:uppercase;letter-spacing:.45px}td{padding:10px;border-bottom:1px solid #e4eaed;vertical-align:top}td .muted{font-size:11px}details{border:1px solid var(--line);border-radius:7px;margin-top:9px;background:white}summary{cursor:pointer;padding:11px 13px;font-weight:650}details>div{padding:0 13px 13px}.anchor{padding:8px;border-bottom:1px solid #e5ebee;font-size:12px;display:flex;gap:9px}.anchor b{min-width:18px}.tag{font-size:10px;font-weight:700;text-transform:uppercase;color:#47626c;background:#eaf0f3;border-radius:4px;padding:2px 5px}.sectionlabel{font-size:12px;font-weight:700;color:var(--teal);text-transform:uppercase;letter-spacing:.7px;margin:0 0 10px}.source{overflow-wrap:anywhere}.empty{border:1px dashed #cbd7db;border-radius:8px;padding:26px;text-align:center;color:var(--muted)}.report{max-width:920px;margin:auto;background:white;border:1px solid var(--line);padding:38px;border-radius:8px}.report .rhead{border-bottom:4px solid var(--teal);padding-bottom:23px;margin-bottom:22px}.report section{margin-top:25px}.report h2{margin-bottom:10px}.report p{margin:8px 0}.report ul{padding-left:20px}.report .rfoot{border-top:1px solid var(--line);font-size:11px;color:var(--muted);padding-top:15px;margin-top:28px}.toast{position:fixed;bottom:16px;right:18px;max-width:400px;background:#133d45;color:#fff;box-shadow:0 8px 22px #0003;padding:12px 18px;border-radius:8px;z-index:10;display:none}.switchrow{display:flex;gap:6px;flex-wrap:wrap}.steps{display:flex;gap:10px;flex-wrap:wrap;margin:0 0 18px}.step{background:white;border:1px solid var(--line);padding:7px 12px;border-radius:5px;color:var(--muted);font-size:12px}.step.on{background:#e3f4f0;color:#076b65;border-color:#a9d7ce}.split{display:grid;grid-template-columns:1.4fr 1fr;gap:16px}.scroll{max-height:390px;overflow:auto}.nowrap{white-space:nowrap}.report h1{font-size:28px}.printonly{display:none}@media(max-width:900px){.shell{grid-template-columns:65px minmax(0,1fr)}.sidebar{padding:14px 6px}.brand{padding:0 5px 22px}.brand .brandtext,.navlabel,.nav button b,.sidebar footer{display:none}.nav button{justify-content:center;padding:13px 0}.nav button span{font-size:19px}.wrap{padding:18px}.top{padding:12px 18px}.g4{grid-template-columns:repeat(2,1fr)}.split,.g3{grid-template-columns:1fr}.hero{flex-direction:column;align-items:flex-start}}@media(max-width:540px){.g2,.g4{grid-template-columns:1fr}.heading{flex-direction:column}.bar-row{grid-template-columns:1fr 60px 48px}.bar-row .bar{display:none}.report{padding:18px}.top .right{display:none}}@media print{@page{margin:14mm;size:A4}body{background:white;font-size:11px}.shell{display:block}.sidebar,.top,.heading,.no-print,.toast{display:none!important}.wrap{padding:0;max-width:none}.report{border:0;padding:0;max-width:none}.report .rhead{break-inside:avoid}.report section{margin-top:17px}.report table{font-size:10px}tr,.report .card{break-inside:avoid}.printonly{display:block}.report h2{font-size:16px}.report h1{font-size:23px}a{color:inherit;text-decoration:none}.pill{border:1px solid #ccc}.report td{word-break:break-word}.tablewrap{overflow:visible}}
 #scopeProgress{flex-basis:100%;width:100%;margin:0 0 10px}#setupError{border:1px solid #bd8b35;margin-bottom:14px} .field input:focus,.field textarea:focus{outline:2px solid #087e78;outline-offset:1px}
 .v6factor{border:1px solid var(--line);border-radius:8px;margin-top:10px;padding:10px 13px}.v6factor>summary{display:flex;gap:12px;align-items:center;flex-wrap:wrap;cursor:pointer}.v6name{flex:1;font-weight:700}.v6rating{font-weight:750;color:var(--teal);font-size:17px}.v6indicator{padding:12px 0;border-top:1px solid var(--line)}.v6indhead{display:flex;justify-content:space-between;gap:8px;align-items:center}.v6indicator p{margin-top:5px}.v6indicator ul{margin:7px 0;padding-left:20px}.v6score .metric{margin:5px 0}@media print{.v6factor{break-inside:auto}.v6indicator{break-inside:avoid}.v6score button{display:none}}
-</style><script async src="https://js.puter.com/v2/"></script></head><body><div class="shell"><aside class="sidebar"><div class="brand"><div class="brandmark">↗</div><div class="brandtext"><strong>Change Ready<br>Analyzer</strong><small>IIM Lucknow · Group 8 · V8.1</small></div></div><div class="navlabel">ASSESSMENT</div><nav class="nav" id="nav"></nav><footer>CHANGE READY ANALYZER V8.1<br>Secondary evidence only · Draft methodology</footer></aside><div class="content"><header class="top"><div class="trail">Group 8 &nbsp;/&nbsp; <strong id="crumb">Overview</strong></div><div class="right"><span class="status-dot"></span><small>V8.1 · Live GPT research + evidence backup</small></div></header><main id="app" class="wrap"></main></div></div><div id="toast" class="toast" role="status"></div><script>
+</style><script async src="https://js.puter.com/v2/"></script></head><body><div class="shell"><aside class="sidebar"><div class="brand"><div class="brandmark">↗</div><div class="brandtext"><strong>Change Ready<br>Analyzer</strong><small>IIM Lucknow · Group 8 · V9</small></div></div><div class="navlabel">ASSESSMENT</div><nav class="nav" id="nav"></nav><footer>CHANGE READY ANALYZER V9<br>Secondary evidence only · Draft methodology</footer></aside><div class="content"><header class="top"><div class="trail">Group 8 &nbsp;/&nbsp; <strong id="crumb">Overview</strong></div><div class="right"><span class="status-dot"></span><small>V9 · Dynamic public research + GPT</small></div></header><main id="app" class="wrap"></main></div></div><div id="toast" class="toast" role="status"></div><script>
 
 /* Change Ready Analyzer — deterministic engine v1.0.0. Draft operationalization of Group 8 midterm. */
 const VERSION='6.0.0';
@@ -320,6 +320,111 @@ const setup81=setup;
 setup=function(){return setup81().replace('Problem statement / proposed change (optional)','Describe the transformation / problem (optional)').replace('Demand classification override (optional)','Transformation type (optional)').replace('Leave blank for a general assessment of existing capabilities.','Only company name and industry are required. Leave both transformation fields blank for a general assessment of existing capabilities.');};
 const tests81=runTests;
 runTests=function(){let ts=tests81(),q=normalizedProfile({company:'Synthetic only',industry:'IT',description:'',typeChoice:'auto'}),a=availableAssessment({profile:q,evidence:[],flags:{}}),h=headlineScore81(a);ts.push({name:'36 · Two required inputs only',expected:'General; valid intake',actual:q.type+'; '+(scopeIssues(q).join(', ')||'valid'),pass:q.type==='general'&&!scopeIssues(q).length});ts.push({name:'37 · Numeric starting assumption without false evidence',expected:'2.5 assumption; evidence score NEI',actual:h.value+'; '+a.available.value,pass:h.value===2.5&&h.assumption&&a.available.value===null});let b=availableAssessment({profile:q,evidence:[makeEvidence('81','D1.1',3,{date:q.cutoff,approved:false})],flags:{}}),k=headlineScore81(b);ts.push({name:'38 · Evidence supersedes assumption',expected:'3.0; not assumption',actual:String(k.value),pass:k.value===3&&!k.assumption});return ts;};
+
+// V9: company-only intake, immediate public-source fallback, and resilient GPT web research.
+const normalize9=normalizedProfile;
+normalizedProfile=function(q){let x=normalize9(q);x.company=String(x.company||'').trim();x.industry=String(x.industry||'').trim();return x;};
+scopeIssues=function(q){return !String(q.company||'').trim()?['company']:!isoDate(q.cutoff)?['valid cutoff date']:[];};
+const setup9=setup;
+setup=function(){return setup9().replace('Industry *','Industry (optional)').replace('Enter company and industry. Add a problem only if you want the analysis to address a specific issue.','Enter the company name. Industry and transformation details are optional.').replace('Only company name and industry are required.','Only company name is required. Industry will be researched when omitted.').replace('No additional fields are mandatory.','Only company name is mandatory.');};
+const updateScope9=updateScope;
+updateScope=function(){updateScope9();const el=document.getElementById('scopeProgress');if(el&&!draftProfile().industry&&!scopeIssues(draftProfile()).length)el.textContent+=' Industry will be inferred from public sources where available.';};
+function companyKey9(s){return String(s||'').toLowerCase().replace(/[^a-z0-9 ]/g,' ').replace(/\b(limited|ltd|plc|incorporated|inc|corporation|corp|company|co)\b/g,'').replace(/\s+/g,' ').trim();}
+function backup9(q){
+ if(q.type!=='general')return [];
+ const k=companyKey9(q.company),base={category:'Company claim',direct:true,credible:true,adverse:false,conflict:false,approved:false,excerptType:'Paraphrase'};
+ if(k==='wipro')return wiproPack8().filter(e=>e.date<=q.cutoff);
+ let rows=[];
+ const make=(id,indicator,anchor,source,origin,url,date,location,excerpt,notes)=>({...base,id,indicator,anchor,source,origin,url,date,location,excerpt,notes});
+ if(['tcs','tata consultancy services'].includes(k)){
+ let u='https://www.tcs.com/who-we-are/newsroom/press-release/tcs-financial-results-q4-fy-2026',s='TCS FY26 financial results',o='Tata Consultancy Services',d='2026-04-09';
+ rows=[make('C9T1','D8.1',3,s,o,u,d,'FY2026 Annual Highlights','TCS reports 69 million learning hours and more than 270,000 staff with advanced AI/ML proficiency.','Documented training participation; effectiveness not independently confirmed.'),make('C9T2','D7.2',3,s,o,u,d,'Talent Development','Reported large-scale AI/ML capability development and 5.2 million competencies acquired.','Supports skills foundation; does not establish work-system effectiveness.'),make('C9T3','D8.2',2,s,o,u,d,'Research and Innovation','TCS reports 1,833 AI-related patent applications and 573 grants.','Exploration is evidenced; protected integration with exploitation remains unclear.')];
+ }
+ if(k==='unilever'){
+ let u='https://www.unilever.com/investors/the-magnum-ice-cream-company-demerger/',s='Unilever Ice Cream demerger milestones',o='Unilever',d='2025-12-08';
+ rows=[make('C9U1','D1.3',3,s,o,u,d,'Key dates and separation','The ice cream unit became standalone, consistent with the stated portfolio simplification objective.','Past strategic adaptation; not proof of readiness for any future change.'),make('C9U2','D5.3',3,s,o,u,d,'Key dates','Unilever disclosed staged standalone operations, shareholder documentation, regulatory filing, completed demerger and listing milestones.','Reported monitoring and follow-through in a past initiative; outcome not independently corroborated.')];
+ }
+ if(k==='tata steel'){
+ let u='https://www.tatasteel.com/media/newsroom/press-releases/india/2024/tata-steel-receives-the-golden-peacock-national-training-award-2024/';
+ // Source publication date not inferred: this pack is intentionally omitted until exact date is verified.
+ }
+ return rows.filter(e=>e.date<=q.cutoff);
+}
+function addDraft9(workspace,rows){
+ const keys=new Set(workspace.evidence.map(e=>[e.indicator,e.url,e.excerpt,e.anchor].join('|')));let n=0;
+ for(const e of rows){let key=[e.indicator,e.url,e.excerpt,e.anchor].join('|');if(!keys.has(key)){workspace.evidence.push(e);keys.add(key);n++;}}
+ save();return n;
+}
+// Public lookup is independent of GPT. A snapshot is context, not a verified readiness rating.
+async function publicLookup9(q){
+ const url='https://en.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&origin=*&redirects=1&prop=extracts%7Cinfo%7Crevisions%7Cpageprops&inprop=url&rvprop=ids%7Ctimestamp&explaintext=1&titles='+encodeURIComponent(q.company);
+ const res=await timed8(fetch(url,{credentials:'omit'}),12000,'Public lookup');if(!res.ok)throw Error('Public lookup HTTP '+res.status);
+ const data=await res.json(),item=data?.query?.pages?.[0];
+ if(!item||item.missing||item.pageprops?.disambiguation!==undefined||!item.extract||!item.revisions?.[0])throw Error('No unambiguous public company article found');
+ if(!/\b(company|corporation|business|manufacturer|bank|enterprise|firm|conglomerate|provider|retailer|group)\b/i.test(item.extract.slice(0,1200)))throw Error('Public result not identified as a company');
+ const rev=item.revisions[0],date=String(rev.timestamp||'').slice(0,10);
+ if(!isoDate(date)||date>q.cutoff)throw Error('Public snapshot not within evidence cutoff');
+ return {title:item.title,url:'https://en.wikipedia.org/w/index.php?oldid='+rev.revid,date,extract:item.extract.slice(0,35000)};
+}
+function publicPanel9(){
+ const x=state.publicContext9;if(!x)return '';
+ return '<div class="card space"><h2>Automatically retrieved public company profile</h2><p><a href="'+esc(x.url)+'" target="_blank" rel="noopener">'+esc(x.title)+'</a> · Wikipedia snapshot '+esc(x.date)+'</p><p class="sub">Public background only; not scored unless a relevant observable indicator can be supported. Source is editable secondary material and requires review.</p><details><summary>View retrieved company background</summary><p style="white-space:pre-wrap">'+esc(x.extract.slice(0,12000))+'</p></details></div>';
+}
+const overview9=overview;overview=function(){return overview9()+publicPanel9();};
+const report9=reportContent;reportContent=function(r){return report9(r)+publicPanel9();};
+const research9=research;research=function(){return research9()+publicPanel9();};
+function searchPrompt9(q){
+ return compactPrompt8({...q,industry:q.industry||'Infer actual industry from reliable company sources'},active(q))+
+ '\nSearch the web before responding. Return at most 12 records across dimensions, with actual evidence; prioritize indicators with explicit observations. Do not leave the whole array empty if relevant public evidence exists. Use the exact indicator IDs. Do not manufacture evidence or dates. If the industry was omitted, establish the company identity and actual industry from sources. Only a short JSON response.';
+}
+async function chat9(prompt,model,tools=true){
+ const options={model,max_tokens:6500};if(tools)options.tools=[{type:'web_search'}];
+ return timed8(window.puter.ai.chat(prompt,options),65000,'GPT '+model);
+}
+runLiveResearch=async function(){
+ if(liveBusy)return;
+ if(page==='setup'){saveProfile();if(page!=='research')return;}
+ const q=clone(p()),workspace=state,signature=JSON.stringify(q);
+ if(scopeIssues(q).length){go('setup');return;}
+ const same=()=>state===workspace&&JSON.stringify(p())===signature;
+ liveBusy=true;v8Log=[];v8Raw=[];liveMessage='Collecting public information';go('research');
+ log8('Company: '+q.company+' | '+(q.industry||'Industry to be inferred')+' | '+q.type);
+ // Install the dated, explicitly labelled demonstration pack before any external request.
+ const cached=backup9(q);if(cached.length){addDraft9(workspace,cached);log8('Loaded '+cached.length+' dated public-source backup records; provisional score '+scoreString(availableAssessment(workspace).available)+'. Live research will continue.');}
+ // Start a credential-free lookup in parallel. It must never block the main research service.
+ const lookup=publicLookup9(q).then(x=>{if(same()){workspace.publicContext9=x;save();log8('Public source retrieved: '+x.title+' (snapshot '+x.date+').');}return x;}).catch(e=>{if(same())log8('Public lookup: '+v8Err(e));return null;});
+ let usable=0;
+ try{
+   if(!window.puter?.ai?.chat)throw Error('Puter SDK unavailable. Check network/ad blocker. You can use the manual ChatGPT fallback.');
+   // Let the documented chat call handle authentication. Do not rely on a separate sign-in popup.
+   const models=[V8_MODEL,'openai/gpt-5.2-chat'];
+   for(const model of models){
+     if(!same())break;
+     try{
+       log8('Searching public sources through '+model+'…');
+       const response=await chat9(searchPrompt9(q),model);
+       if(!same())return;
+       const raw=responseText8(response);
+       v8Raw.push({model,text:raw,webSearchRequests:response?.usageDetails?.webSearchRequests??null});
+       const result=decode8(response,q);
+       log8('GPT returned '+result.received+' records; '+result.accepted.length+' admissible.');
+       for(const [reason,n] of Object.entries(result.rejections))log8('Excluded '+n+': '+reason);
+       if(result.accepted.length){usable=addDraft9(workspace,result.accepted);log8('Calculated company score '+scoreString(availableAssessment(workspace).available)+'.');break;}
+     }catch(e){if(!same())return;log8(model+' failed: '+v8Err(e));if(/payment|quota|allowance|unauthorized|sign.in|balance/i.test(v8Err(e)))break;}
+   }
+ }catch(e){if(same())log8('Live GPT unavailable: '+v8Err(e));}
+ finally{
+   // The public lookup completes independently, with a bounded wait.
+   await lookup;
+   if(!same()){liveBusy=false;return;}
+   let a=availableAssessment(workspace);
+   liveBusy=false;liveError=a.available.value===null;
+   log8(a.available.value!==null?'Final available-evidence score '+scoreString(a.available)+'; '+a.available.dimensions+'/'+a.available.totalDimensions+' dimensions.':'No supported numerical company rating could be established. The 2.5 midpoint is assumption only; manual web research is available.');
+   go('overview');
+ }
+};
+const tests9=runTests;
+runTests=function(){let ts=tests9(),q=normalizedProfile({company:'TCS',industry:'',description:'',cutoff:'2026-12-09'}),rows=backup9(q),a=availableAssessment({profile:q,evidence:rows,flags:{}});ts.push({name:'39 · Company-only assessment',expected:'Valid general scope',actual:scopeIssues(q).join(', ')||q.type,pass:!scopeIssues(q).length&&q.type==='general'});ts.push({name:'40 · Automatic dated TCS backup',expected:'3 records and numeric company score',actual:rows.length+'; '+a.available.value,pass:rows.length===3&&a.available.value!==null});let u=normalizedProfile({...q,company:'Unilever'}),ua=availableAssessment({profile:u,evidence:backup9(u),flags:{}});ts.push({name:'41 · Different company backup',expected:'Numeric company score',actual:String(ua.available.value),pass:ua.available.value!==null});ts.push({name:'42 · No wrong-company backup',expected:'0',actual:String(backup9({...q,company:'Unknown Synthetic Firm'}).length),pass:backup9({...q,company:'Unknown Synthetic Firm'}).length===0});return ts;};
 
 render();
 
